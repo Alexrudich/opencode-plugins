@@ -1,0 +1,36 @@
+{
+  "name": "opencode-windows-utf8-shell",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that forces UTF-8 for shell commands in Windows PowerShell 5.1",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "windows",
+    "powershell",
+    "utf8",
+    "cyrillic"
+  ],
+  "author": "Alexander Rudich <rudichalex@yandex.ru>",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alexrudich/opencode-plugins.git",
+    "directory": "packages/windows-utf8-shell"
+  },
+  "homepage": "https://github.com/Alexrudich/opencode-plugins/tree/main/packages/windows-utf8-shell",
+  "bugs": {
+    "url": "https://github.com/Alexrudich/opencode-plugins/issues"
+  }
+}
