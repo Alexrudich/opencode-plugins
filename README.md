@@ -10,25 +10,21 @@ Public OpenCode plugins by Alexander Rudich.
 
 ## Install
 
-### npm
-
-```sh
-opencode plugin add opencode-windows-utf8-shell@latest
-```
-
-Or add the package manually to `opencode.json`:
-
-```json
-{
-  "plugins": ["opencode-windows-utf8-shell@latest"]
-}
-```
-
-### From this repository
+Install directly from GitHub with OpenCode CLI:
 
 ```sh
 opencode plugin add 'github:Alexrudich/opencode-plugins#main::path:packages/windows-utf8-shell'
 ```
+
+Or add it manually to `opencode.json`:
+
+```json
+{
+  "plugins": ["github:Alexrudich/opencode-plugins#main::path:packages/windows-utf8-shell"]
+}
+```
+
+No npm account or package publishing is required. OpenCode installs npm-compatible Git package specs itself.
 
 ## Development
 

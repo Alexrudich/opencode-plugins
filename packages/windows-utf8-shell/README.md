@@ -17,22 +17,26 @@ OpenCode runs Windows PowerShell 5.1 with console code page 866. Cyrillic and ot
 
 ## Install
 
+Install directly from GitHub with OpenCode CLI:
+
 ```sh
-opencode plugin add opencode-windows-utf8-shell@latest
+opencode plugin add 'github:Alexrudich/opencode-plugins#main::path:packages/windows-utf8-shell'
 ```
 
 Or add it manually to `~/.config/opencode/opencode.json`:
 
 ```json
 {
-  "plugins": ["opencode-windows-utf8-shell@latest"]
+  "plugins": ["github:Alexrudich/opencode-plugins#main::path:packages/windows-utf8-shell"]
 }
 ```
+
+No npm account or package publishing is required. OpenCode installs npm-compatible Git package specs itself.
 
 Update with:
 
 ```sh
-opencode plugin update opencode-windows-utf8-shell
+opencode plugin update
 ```
 
 ## Requirements

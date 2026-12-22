@@ -21,9 +21,6 @@
   ],
   "author": "Alexander Rudich <rudichalex@yandex.ru>",
   "license": "MIT",
-  "publishConfig": {
-    "access": "public"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Alexrudich/opencode-plugins.git",
